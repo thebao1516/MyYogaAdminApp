@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "262465237311",
+    "firebase_url": "https://myyogaapp-r6-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "myyogaapp-r6",
+    "storage_bucket": "myyogaapp-r6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:262465237311:android:8fcb61ac119efd5ae1238a",
+        "android_client_info": {
+          "package_name": "com.example.myyogaadmin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDs_RKMT68Wl34c0gaM1SAcQBhyYrvLrEI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
